@@ -1,0 +1,16 @@
+{
+	"name": "omp-remote-workers",
+	"version": "0.1.0",
+	"description": "Run durable omp workers on a remote host over SSH and follow their transcripts in Agent Hub.",
+	"license": "MIT",
+	"type": "module",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/al-dioooo/omp-remote-workers.git"
+	},
+	"keywords": ["omp", "oh-my-pi", "omp-plugin", "omp-extension"],
+	"files": ["extension", "broker", "scripts", "README.md", "LICENSE"],
+	"omp": {
+		"extensions": ["./extension/remote-workers.ts"]
+	}
+}
